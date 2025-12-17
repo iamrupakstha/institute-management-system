@@ -1,0 +1,307 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #789f9f;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+.container {
+    height:640px;
+    width: 79%;
+    max-width: 79%;
+    margin-left: 305px;
+    margin-top: 10px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: relative; /* For positioning the back button */
+    overflow: scroll;
+    
+
+}
+h2 {
+    text-align: center;
+    
+    color: #333;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: 2px solid black underline;
+}
+.button-group {
+    display: flex;
+  justify-content: center; /* centers horizontally */
+  gap: 20px; /* space between buttons */
+  margin: 7px auto; /* vertical spacing & center on page */
+  margin-top: -10px;
+}
+.button-group button {
+    background-color: #003366;
+  color: white;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.button-group button:hover {
+    background-color:  #45a049;
+    transform: translateY(-2px);
+}
+.button-group button.active {
+    background-color: #45a049;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-left: 5px;
+    margin-right:5px ;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #2196F3;
+    font-weight: 600;
+    color: white;
+}
+
+th:nth-child(6) { /* Assuming "Join Date" is the 6th column */
+width: 200px; /* Adjust as needed */
+min-width: 100px;
+max-width: 250px;
+}
+
+/* Style for the action buttons container */
+td.action-buttons {
+    text-align: center;
+    white-space: nowrap; /* Prevent buttons from wrapping */
+}
+
+/* Base style for all action buttons */
+td.action-buttons a {
+    display: inline-block;
+    padding: 6px 8px;
+    margin: 0 3px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+/* Edit button style */
+td.action-buttons a:first-child {
+    background-color: #3498db; /* Blue */
+}
+
+/* Delete button style */
+td.action-buttons a:last-child {
+    background-color: #e74c3c; /* Red */
+}
+
+/* Hover effects */
+td.action-buttons a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Edit button hover */
+td.action-buttons a:first-child:hover {
+    background-color: #2980b9; /* Darker blue */
+}
+
+/* Delete button hover */
+td.action-buttons a:last-child:hover {
+    background-color: #c0392b; /* Darker red */
+}
+
+/* Icon adjustments */
+td.action-buttons a i {
+    vertical-align: middle;
+}
+
+
+
+#staffListSection {
+    display: block;
+}
+#addstaffSection {
+    display: none;
+}
+.add-staff-form {
+    max-width: 800px;
+    margin-left:150px;
+    margin-top: 0px;
+    background-color: #ffffff; /* clean white */
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.add-staff-form label {
+    font-weight: 500;
+    margin-top: 5px;
+    display: block;
+    align-content: center;
+}
+.add-staff-form input, .add-staff-form textarea {
+    width: 80%;
+    padding: 7px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+.add-staff-form input:focus, .add-staff-form textarea:focus {
+    border-color: #2196F3;
+    outline: none;
+}
+.add-staff-form .submit-btn {
+    width: 80%;
+    padding: 12px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.add-staff-form .submit-btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+.error-message {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+.success-message {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+/* search bar*/
+#searchInput {
+width:50%;
+padding: 10px;
+margin-top: 5px ;
+margin-bottom: 1px;
+border: 1px solid #ccc;
+border-radius: 8px;
+font-size: 16px;
+transition: border-color 0.3s ease;
+}
+
+#searchInput:focus {
+border-color: #2196F3;
+outline: none;
+}
+
+#searchInput {
+padding: 10px;
+font-size: 16px;
+border: 1px solid #ccc;
+border-radius: 5px;
+width: 250px;
+outline: none;
+}
+
+.searchbtn {
+background-color: #007bff;
+padding: 10px 15px;
+border-radius: 5px;
+}
+
+.searchbtn i {
+font-size: 18px;
+color: #fff
+}
+
+.searchbtn:hover {
+background-color: #0056b3;
+transform: scale(1.05);
+}
+
+
+/* Back Button Styles */
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.back-btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+/* Animation for section transitions */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+#staffListSection, #addstaffSection {
+    animation: fadeIn 0.5s ease;
+}
+
+button {
+background: none;
+border: none;
+cursor: pointer;
+}
+
+button i {
+font-size: 16px;
+color: black;
+}
+
+button i:hover {
+color: #007bff;
+}
+
+.edit-btn, .delete-btn {
+text-decoration: none;
+margin: 0 5px;
+}
+
+.edit-btn i {
+color:rgb(193, 253, 207);
+}
+
+.delete-btn i {
+color:rgb(250, 197, 202);
+}
+
+.edit-btn i:hover, .delete-btn i:hover {
+opacity: 0.7;
+}
+
+.form-group{
+margin-top: 5px;
+display: grid;
+gap:20px;
+grid-template-columns: 1fr 1fr;
+}
+
+

@@ -1,0 +1,203 @@
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #789f9f;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+.container {
+    height:640px;
+    width: 79%;
+    max-width: 79%;
+    margin-left: 305px;
+    margin-top: 10px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    position: relative; /* For positioning the back button */
+    overflow: scroll;
+    
+}
+h2 {
+    text-align: center;
+    color: #333;
+   
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: 2px solid black underline;
+}
+.button-group {
+ display: flex;
+  justify-content: center; /* centers horizontally */
+  gap: 20px; /* space between buttons */
+  margin: 7px auto; /* vertical spacing & center on page */
+  margin-top: -10px;
+    
+}
+.button-group button {
+   background-color: #003366;
+  color: white;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.button-group button:hover {
+    background-color:  #45a049;
+    transform: translateY(-2px);
+}
+.button-group button.active {
+    background-color: #45a049;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #2196F3;
+    font-weight: 600;
+    color: white;
+}
+
+
+
+
+#studentListSection {
+    display: block;
+}
+#addCourseSection {
+    display: none;
+}
+
+.add-course-form {
+   max-width: 800px;
+    margin-left:150px;
+    margin-top: 0px;
+    background-color: #ffffff; /* clean white */
+    padding: 20px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+    
+}
+.add-course-form label {
+    font-weight: 500;
+    margin-top: 5px;
+    display: block;
+    align-content: center;
+    
+}
+.add-course-form input, .add-course-form textarea {
+    width:70%;
+    padding: 10px;
+    margin: 5px 0 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+.add-course-form input:focus, .add-course-form textarea:focus {
+    border-color: #2196F3;
+    outline: none;
+}
+.add-course-form .submit-btn {
+    width: 80%;
+    padding: 12px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.add-course-form .submit-btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+.error-message {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+.success-message {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.course-form {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.course-form .detail {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Styling for the action icons */
+td a {
+text-decoration: none;
+margin: 0 5px;
+display: inline-block;
+padding: 5px;
+border-radius: 5px;
+transition: all 0.3s ease-in-out;
+}
+
+/* Edit button */
+td a:nth-child(1) {
+color: #ffffff;
+background-color:rgb(78, 196, 5); /* Blue */
+}
+
+td a:nth-child(1):hover {
+background-color:rgb(9, 110, 1);
+}
+
+/* Delete button */
+td a:nth-child(2) {
+color: #ffffff;
+background-color: #dc3545; /* Red */
+}
+
+td a:nth-child(2):hover {
+background-color: #a71d2a;
+}
+
+/* Icon styling */
+td a i {
+font-size: 16px;
+vertical-align: middle;
+}
+
+/* Animation for section transitions */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+#studentListSection, #addCourseSection {
+    animation: fadeIn 0.5s ease;
+}

@@ -1,0 +1,85 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(bc.jpg);
+    background-size: cover;
+    opacity:5;
+    
+}
+.sidebar {
+    margin-top: 0;
+    width: 290px; /* Reduced from 300px for better space utilization */
+    min-width: 290px; /* Minimum width to prevent shrinking */
+    background: #003366;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding: 20px;
+    overflow-y:hidden;
+    box-sizing: border-box; /* Includes padding in width calculation */
+    transition: width 0.3s ease; /* Smooth transition for responsive adjustments */
+}
+
+
+
+.sidebar-header img {
+    margin-top: 1px;
+    height: 80px;
+    width: 80px;
+    width: auto;
+    text-align: center;
+    border-radius: 50px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #FFFFFF;
+    gap:5px;
+    line-height: 1.2;
+    font-size: large;
+    font-family: 'Roboto', sans-serif;
+    text-decoration:double;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+    border-radius:10px;
+    border: none;
+    background-color:  #003366;
+
+}
+
+.sidebar ul li a:hover{
+    background-color: #2A9D8F;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius:10px;
+}
+.sidebar ul li a.active {
+    background-color: #2A9D8F;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius: 10px;  
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+            /* Adjust the height as needed */
+}
+.sidebar-header img {
+    width: 70px;
+    height:70px;
+    
+}
+

@@ -1,0 +1,344 @@
+/* Form Container Styles */
+.form-container {
+    width: 450px; /* Fixed width */
+    height: 550px; /* Fixed height */
+    position: relative;
+}
+
+/* Form Box Styles - Applied to all forms */
+.form-box {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    opacity:98.9%;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.4s ease;
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow-y: hidden; 
+}
+
+.form-box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(106, 8, 210, 0.15);
+}
+
+/* Specific form adjustments */
+#user-auth {
+    height: 100%;
+}
+
+#login, #register {
+    height: calc(100% - 60px); /* Account for button-box height */
+    overflow-y: auto;
+}
+
+/* Contact form specific styling */
+#contact-admin .input-group {
+    height: calc(100% - 40px); /* Account for heading space */
+}
+
+/* Admin login form specific styling */
+#admin-auth .input-group {
+    height: calc(100% - 40px); /* Account for heading space */
+}
+/* Form Elements */
+.button-box {
+    width: 75%;
+    margin: 0 auto 30px;
+    position: relative;
+    display: flex;
+    background: #dfdddd;
+    border-radius: 30px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 20px 9px rgba(57, 55, 55, 0.5);
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-weight: 600;
+    color: #4a5568;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.toggle-btn.active {
+    color: white;
+}
+
+#btn {
+
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 110px;
+    height: 100%;
+    background: linear-gradient(to right, #ff105f, #ffad06);
+    border-radius: 30px;
+    transition: 0.5s;
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 50%;
+    background: linear-gradient(to right, #ff105f, #ffad06);
+    border-radius: 30px;
+    transition: all 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+    z-index: 0;
+}
+
+.input-group {
+    width: 100%;
+    transition: all 0.4s ease;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.input-field:hover {
+    border-color: #cbd5e0;
+}
+
+.input-field:focus-within {
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.input-field i {
+    font-size: 20px;
+    color: #718096;
+    margin-right: 10px;
+}
+
+.input-field input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+}
+
+.password-toggle {
+    cursor: pointer;
+    color: #718096;
+    transition: all 0.2s ease;
+}
+
+.password-toggle:hover {
+    color: #4a5568;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin: 20px 0;
+    background: linear-gradient(to right, #ff105f, #ffad06);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(to right, #e00e56, #ff9d00);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 16, 95, 0.3);
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    color: #4a5568;
+}
+
+.checkbox-container input {
+    margin-right: 10px;
+}
+
+.error-message {
+    color: #e53e3e;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* Password Strength */
+.password-strength {
+    margin: 10px 0;
+}
+
+.strength-bar {
+    height: 5px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.strength-bar::after {
+    content: '';
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: #e53e3e;
+    transition: all 0.3s ease;
+}
+
+.strength-text {
+    font-size: 12px;
+    color: #718096;
+}
+
+/*error message*/
+.error-message {
+    background-color: #ffdddd;
+    border-left: 6px solid #f44336;
+    color: #a94442;
+    padding: 12px 16px;
+    margin: 15px 0;
+    border-radius: 4px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Optional: smooth fade-in effect */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Form Visibility */
+.form-box {
+    display: none;
+}
+
+.form-box.active {
+    display: block;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .about-section, .form-container {
+        width: 90%;
+        max-width: 600px;
+        margin: 20px 0;
+    }
+
+    .about-section {
+        margin-top: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .top-row {
+        padding: 0 20px;
+    }
+
+    .auth-buttons button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .about-section, .form-box {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .button-box {
+        flex-direction: column;
+        background: transparent;
+        gap: 10px;
+    }
+
+    #btn {
+        display: none;
+    }
+
+    .toggle-btn {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+
+    .about-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+.modal-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    max-width: 400px;
+    width: 90%;
+}
+.modal-box p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.modal-box button {
+    padding: 8px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.modal-box button:hover {
+    background: #0069d9;
+}

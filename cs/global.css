@@ -1,0 +1,172 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(bc.jpg);
+    background-size: cover;
+    opacity:5;
+    
+
+}
+.top-row {
+    color: #FFFFFF;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #264653;
+    padding: 0 10px;
+    top: 0;           /* Stick to the top */
+    left: 0;          /* Align to the left */
+    width:98.8%;      /* Full width */
+    z-index: 1000;    /* Ensure it's above other elements */
+}
+
+.logo {
+    font-size: 32px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #ffffff; /* Base color for "Insti" */
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.logo a span {
+    color: #ffad06; /* Different color for "FLOW" */
+    font-weight: bold;
+}
+
+.logo a:hover span {
+    transform: translateY(-2px);
+    color: #ffffff; /* Change "FLOW" color on hover */
+}
+
+.logo a:hover {
+    transform: translateY(-2px);
+    color:   #ffad06; /* Optional: slightly darker on hover */
+}
+
+
+.top-row .logo b {
+    font-size: 12px; /* Adjust font size */
+    margin: 0;
+    line-height: 1;
+}
+
+
+.sidebar {
+    margin-top: 0;
+    width: 250px;
+    background: #003366; /* Sidebar color */
+    color: white;
+    height: 100vh; /* Full height */
+    position: fixed;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.sidebar-header img {
+    height: 80px;
+    width: 80px;
+    width: auto;
+    text-align: center;
+    border-radius: 50px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: #FFFFFF;
+    gap: 10px;
+    font-size: large;
+    font-family: 'Roboto', sans-serif;
+    text-decoration:double;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    transition: background 0.3s;
+    border-radius:10px;
+    border: none;
+    background-color:  #003366;
+
+}
+
+.sidebar ul li a:hover{
+    background-color: #2A9D8F;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius:10px;
+}
+.sidebar ul li a.active {
+    background-color: #2A9D8F;
+  color: #FFFFFF;
+  font-weight: bold;
+  border-radius: 10px;  
+}
+
+.sidebar-header {
+    display: flex;
+    justify-content: center;  /* Centers horizontally */
+    align-items: center;      /* Centers vertically */
+            /* Adjust the height as needed */
+}
+.sidebar-header img {
+    width: 70px;
+    height:70px;
+    
+}
+
+
+
+
+footer {
+    background-color:#264653;
+    color: #FFFFFF;
+    padding: 5px 5px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 0px;
+    width:76.6%;
+    opacity: 0.95;
+    margin-left:330px;
+    
+}
+
+
+
+.p-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Space between paragraph and icons */
+    max-width: 1100px;
+    width: 76.6%;
+    text-align: center;
+    min-width: 200px;
+    height:15px;
+    
+}
+
+.p-footer p {
+    margin: 0;
+    font-size: 10px;
+    color: #ecf0f1;
+   align-self: baseline;
+
+}
+

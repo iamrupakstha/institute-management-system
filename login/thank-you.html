@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .thank-you-container {
+            max-width: 600px;
+            margin: 100px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 25px;
+            font-size: 18px;
+        }
+        .icon {
+            font-size: 60px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #1a252f;
+        }
+    </style>
+</head>
+<body>
+    <div class="thank-you-container">
+        <div class="icon">✓</div>
+        <h1>Thank You!</h1>
+        <p>Your message has been successfully sent. We'll get back to you soon.</p>
+        <p>In the meantime, you can check out our <a href="login1.php">homepage</a><p>
+        <a href="login1.php" class="btn">Return to Homepage</a>
+    </div>
+
+    <!-- Optional: Redirect to homepage after 5 seconds -->
+    <script>
+        setTimeout(function() {
+            window.location.href = "/";
+        }, 5000); // 5000 milliseconds = 5 seconds
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+
+.logo {
+    font-size: 32px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #ffffff; /* Base color for "Insti" */
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.logo a span {
+    color: #ffad06; /* Different color for "FLOW" */
+    font-weight: bold;
+}
+
+.logo a:hover span {
+    transform: translateY(-2px);
+    color: #ffffff; /* Change "FLOW" color on hover */
+}
+
+.logo a:hover {
+    transform: translateY(-2px);
+    color:   #ffad06; /* Optional: slightly darker on hover */
+}
